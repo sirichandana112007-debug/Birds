@@ -1,0 +1,167 @@
+body{
+margin:0;
+font-family:'Poppins', sans-serif;
+background:#fdfcdc;
+}
+
+.navbar{
+display:flex;
+justify-content:space-between;
+padding:15px 40px;
+background:#a8d8ea;
+}
+
+.nav-links{
+display:flex;
+gap:20px;
+}
+
+.nav-links a{
+text-decoration:none;
+color:white;
+}
+
+.hero{
+position:relative;
+height:90vh;
+}
+
+.hero video{
+width:100%;
+height:100%;
+object-fit:cover;
+}
+
+.hero-text{
+position:absolute;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+color:white;
+background:rgba(0,0,0,0.4);
+padding:30px;
+border-radius:20px;
+}
+
+.section{
+padding:60px 20px;
+text-align:center;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.gallery img{
+width:100%;
+border-radius:15px;
+}
+
+table{
+width:80%;
+margin:auto;
+border-collapse:collapse;
+}
+
+th{
+background:#a8d8ea;
+color:white;
+}
+
+td,th{
+padding:10px;
+border:1px solid #ddd;
+}
+
+
+.contact-section{
+    background-color: #f6f9ff;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.contact-section h2{
+    font-family: "Poppins", sans-serif;
+    font-size: 32px;
+    color: #3b4a6b;
+    margin-bottom: 30px;
+}
+
+
+#contactForm{
+    max-width: 500px;
+    margin: auto;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+
+.form-group{
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.form-group label{
+    font-size: 14px;
+    color: #444;
+    margin-bottom: 6px;
+}
+
+
+.form-group input,
+.form-group textarea{
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+    outline: none;
+    transition: 0.3s;
+}
+
+
+.form-group input:focus,
+.form-group textarea:focus{
+    border-color: #8ecae6;
+}
+
+
+.form-group textarea{
+    resize: none;
+    height: 100px;
+}
+
+
+button{
+    background-color: #8ecae6;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+
+button:hover{
+    background-color: #6fb6d6;
+}
+
+
+#formMessage{
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+footer{
+background:#a8d8ea;
+text-align:center;
+padding:15px;
+color:white;
+}
